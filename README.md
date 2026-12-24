@@ -1,6 +1,5 @@
-Backend developer in Dhaka. I build web apps and automation on Linux,
-with a current focus on cloud/DevOps and AI agent workflows.
+Backend & full-stack developer in Dhaka. I build web apps and automation on Linux, with a current focus on cloud/DevOps and AI agent workflows.
 
-Python · JavaScript · Node.js · React · Laravel · MySQL · Linux
+**Stack:** TypeScript · Next.js · React · Node.js · Laravel · Python · PostgreSQL · MySQL · Linux
 
-[LinkedIn](https://www.linkedin.com/in/md-abdullah-al-imran-bhuiyan-553b35188/)
+[LinkedIn](https://linkedin.com/in/md-abdullah-al-imran-bhuiyan)
